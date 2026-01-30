@@ -1,0 +1,121 @@
+2026-01-12 23:01:32 INFO  org.example.Student - Student Created 101
+2026-01-12 23:10:25 INFO  org.example.Student - Student Created 101
+2026-01-12 23:10:32 INFO  org.example.Student - Student Created 102
+2026-01-12 23:10:39 INFO  org.example.Student - Student Created 103
+2026-01-12 23:10:45 INFO  org.example.Student - Student Created 101
+2026-01-12 23:10:45 INFO  org.example.Student - Student Created 102
+2026-01-12 23:10:45 INFO  org.example.Student - Student Created 103
+2026-01-12 23:13:18 INFO  org.example.DBUtil - Application Started
+2026-01-12 23:13:25 INFO  org.example.DBUtil - Input Command: VIEW_ALL
+2026-01-12 23:13:25 INFO  org.example.DBUtil - Fetching all students
+2026-01-12 23:13:25 INFO  org.example.Student - Student Created 101
+2026-01-12 23:13:25 INFO  org.example.Student - Student Created 102
+2026-01-12 23:13:25 INFO  org.example.Student - Student Created 103
+2026-01-12 23:14:14 INFO  org.example.DBUtil - Application Started
+2026-01-12 23:19:26 INFO  org.example.DBUtil - Application Started
+2026-01-12 23:20:07 INFO  org.example.DBUtil - Input Command: ENROLL 101 Mathematics
+2026-01-12 23:20:17 INFO  org.example.DBUtil - Input Command: ENROLL 102 Mathematics
+2026-01-12 23:20:21 INFO  org.example.DBUtil - Input Command: VIEW_ALL
+2026-01-12 23:20:21 INFO  org.example.DBUtil - Fetching all students
+2026-01-12 23:20:21 INFO  org.example.Student - Student Created 101
+2026-01-12 23:20:21 INFO  org.example.Student - Student Created 102
+2026-01-12 23:20:21 INFO  org.example.Student - Student Created 103
+2026-01-12 23:21:00 INFO  org.example.DBUtil - Input Command: 
+2026-01-12 23:21:08 INFO  org.example.DBUtil - Application Started
+2026-01-12 23:21:15 INFO  org.example.DBUtil - Input Command: VIEW_ALL
+2026-01-12 23:21:15 INFO  org.example.DBUtil - Fetching all students
+2026-01-12 23:21:16 INFO  org.example.Student - Student Created 101
+2026-01-12 23:21:16 INFO  org.example.Student - Student Created 102
+2026-01-12 23:21:16 INFO  org.example.Student - Student Created 103
+2026-01-12 23:21:29 INFO  org.example.DBUtil - Application Started
+2026-01-12 23:21:42 INFO  org.example.DBUtil - Input Command: ENROLL 101 Mathematics
+2026-01-12 23:21:53 INFO  org.example.DBUtil - Input Command: ENROLL 103 Mathemativs
+2026-01-12 23:22:12 INFO  org.example.DBUtil - Application Started
+2026-01-12 23:22:25 INFO  org.example.DBUtil - Input Command: ENROLL 103 Mathematics
+2026-01-12 23:22:33 INFO  org.example.DBUtil - Input Command: 
+2026-01-12 23:22:37 INFO  org.example.DBUtil - Input Command: VIEW_ALL
+2026-01-12 23:22:37 INFO  org.example.DBUtil - Fetching all students
+2026-01-12 23:22:37 INFO  org.example.Student - Student Created 101
+2026-01-12 23:22:37 INFO  org.example.Student - Student Created 102
+2026-01-12 23:22:37 INFO  org.example.Student - Student Created 103
+2026-01-12 23:24:55 INFO  org.example.DBUtil - Application Started
+2026-01-12 23:25:01 INFO  org.example.DBUtil - Input Command: VIEW_ALL
+2026-01-12 23:25:01 INFO  org.example.DBUtil - Fetching all students
+2026-01-12 23:25:01 INFO  org.example.Student - Student Created 101
+2026-01-12 23:25:01 INFO  org.example.Student - Course Enrolled Mathematics for 101
+2026-01-12 23:25:01 INFO  org.example.Student - Student Created 102
+2026-01-12 23:25:01 INFO  org.example.Student - Course Enrolled Mathematics for 102
+2026-01-12 23:25:01 INFO  org.example.Student - Student Created 103
+2026-01-12 23:25:46 INFO  org.example.DBUtil - Input Command: DELETE 103
+2026-01-12 23:25:46 INFO  org.example.DBUtil - Student Deleted 103
+2026-01-12 23:29:51 INFO  org.example.DBUtil - Application Started
+2026-01-12 23:30:10 INFO  org.example.DBUtil - Input Command: ADD LALA 17 103
+2026-01-12 23:30:10 WARN  org.example.DBUtil - Invalid age entered for 103
+2026-01-12 23:32:26 INFO  org.example.Student - Student Created 201
+2026-01-12 23:32:26 INFO  org.example.Student - Student Created 202
+2026-01-12 23:32:26 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-12 23:33:22 INFO  org.example.Student - Student Created 201
+2026-01-12 23:33:22 INFO  org.example.Student - Student Created 202
+2026-01-12 23:33:22 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-12 23:43:44 INFO  org.example.Student - Student Created 201
+2026-01-12 23:43:44 INFO  org.example.Student - Student Created 202
+2026-01-12 23:43:44 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-12 23:49:07 INFO  org.example.Student - Student Created 301
+2026-01-12 23:49:08 INFO  org.example.Student - Student Created 101
+2026-01-12 23:49:08 INFO  org.example.Student - Course Enrolled Mathematics for 101
+2026-01-12 23:49:08 INFO  org.example.Student - Student Created 102
+2026-01-12 23:49:08 INFO  org.example.Student - Course Enrolled Mathematics for 102
+2026-01-12 23:49:08 INFO  org.example.Student - Student Created 301
+2026-01-12 23:49:36 INFO  org.example.Student - Student Created 301
+2026-01-12 23:49:36 INFO  org.example.Student - Student Created 201
+2026-01-12 23:49:36 INFO  org.example.Student - Student Created 202
+2026-01-12 23:49:36 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-12 23:51:22 INFO  org.example.Student - Student Created 301
+2026-01-12 23:51:22 INFO  org.example.Student - Student Created 201
+2026-01-12 23:51:22 INFO  org.example.Student - Student Created 202
+2026-01-12 23:51:22 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-12 23:54:19 INFO  org.example.Student - Student Created 301
+2026-01-12 23:54:20 INFO  org.example.Student - Student Created 201
+2026-01-12 23:54:20 INFO  org.example.Student - Student Created 202
+2026-01-12 23:54:20 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-12 23:55:41 INFO  org.example.Student - Student Created 301
+2026-01-12 23:55:41 INFO  org.example.Student - Student Created 201
+2026-01-12 23:55:41 INFO  org.example.Student - Student Created 202
+2026-01-12 23:55:41 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-12 23:59:04 INFO  org.example.Student - Student Created 301
+2026-01-12 23:59:04 INFO  org.example.Student - Student Created 201
+2026-01-12 23:59:04 INFO  org.example.Student - Student Created 202
+2026-01-12 23:59:04 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-13 00:00:38 INFO  org.example.Student - Student Created 301
+2026-01-13 00:00:39 INFO  org.example.Student - Student Created 101
+2026-01-13 00:00:39 INFO  org.example.Student - Course Enrolled Mathematics for 101
+2026-01-13 00:00:39 INFO  org.example.Student - Student Created 102
+2026-01-13 00:00:39 INFO  org.example.Student - Course Enrolled Mathematics for 102
+2026-01-13 00:00:39 INFO  org.example.Student - Student Created 301
+2026-01-13 00:00:39 INFO  org.example.Student - Student Created 201
+2026-01-13 00:00:39 INFO  org.example.Student - Student Created 202
+2026-01-13 00:00:39 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-13 00:02:07 INFO  org.example.DBUtil - Application Started
+2026-01-13 00:02:12 INFO  org.example.DBUtil - Input Command: VIEW_ALL
+2026-01-13 00:02:12 INFO  org.example.DBUtil - Fetching all students
+2026-01-13 00:02:12 INFO  org.example.Student - Student Created 101
+2026-01-13 00:02:12 INFO  org.example.Student - Course Enrolled Mathematics for 101
+2026-01-13 00:02:12 INFO  org.example.Student - Student Created 102
+2026-01-13 00:02:12 INFO  org.example.Student - Course Enrolled Mathematics for 102
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 301
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 101
+2026-01-13 00:05:45 INFO  org.example.Student - Course Enrolled Chemistry for 101
+2026-01-13 00:05:45 INFO  org.example.Student - Course Enrolled Mathematics for 101
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 102
+2026-01-13 00:05:45 INFO  org.example.Student - Course Enrolled Mathematics for 102
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 301
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 201
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 202
+2026-01-13 00:05:45 INFO  org.example.Student - Course Enrolled Java for 202
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 900
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 101
+2026-01-13 00:05:45 INFO  org.example.Student - Course Enrolled Chemistry for 101
+2026-01-13 00:05:45 INFO  org.example.Student - Course Enrolled Mathematics for 101
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 102
+2026-01-13 00:05:45 INFO  org.example.Student - Course Enrolled Mathematics for 102
+2026-01-13 00:05:45 INFO  org.example.Student - Student Created 900
