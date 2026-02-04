@@ -23,5 +23,3 @@ A Java-based University Enrollment System that manages students and course enrol
 - JaCoCo
 - SonarQube
 
-
-
